@@ -105,11 +105,11 @@ window.EMPIRE_LISTINGS = [
     photo: ""
   },
   {
-    status: "Active",
+    status: "Price Reduced",
     type: "Wooded Home",
     title: "Turn-Key Country Home on 1.56 Wooded Acres",
     address: "383 CTH B, Pelican Lake, WI 54463",
-    price: 459900,
+    price: 449900,
     beds: 2,
     baths: 2,
     sqft: 1550,
@@ -118,7 +118,8 @@ window.EMPIRE_LISTINGS = [
     agent: "Shelly Kindschuh",
     description:
       "Immaculate 2006-built home with Brazilian Tiger hardwood throughout, cathedral-ceiling living room, 3-season room, main-floor primary and laundry, upstairs loft suite with claw-foot tub, and a detached 2-car garage with room for toys.",
-    // Source: https://www.ezhomesearch.com/propertydetails/us/wi/pelican-lake/383-cth-b-54463/220004/
+    // Source: https://www.realty.com/office/23678353/empire_real_estate (price reduced to $449,900, seen 11/24/2026)
+    // Earlier source: https://www.ezhomesearch.com/propertydetails/us/wi/pelican-lake/383-cth-b-54463/220004/
     url: "https://gnmls.xposureapp.com/portal/wisconsin/InteractiveLink?u=1378732&l=220004&t=mls&h=IGKmGWo5B1a6t4DlSDjE540NgAo%3D",
     photo: ""
   },
