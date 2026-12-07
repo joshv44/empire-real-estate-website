@@ -33,6 +33,24 @@
 window.EMPIRE_LISTINGS = [
   {
     status: "Just Listed",
+    type: "Hunting Cabin / Building Site",
+    title: "Wooded 1.47 Acres on the ATV Trail",
+    address: "399 CTH B, Pelican Lake, WI 54463",
+    price: 79900,
+    beds: 1,
+    baths: 1,
+    sqft: 700,
+    acres: 1.47,
+    mls: "220622",
+    agent: "Shelly Kindschuh",
+    description:
+      "Wooded 1.47-acre property on the ATV trail with well, conventional septic and electric already in place. Fix up the existing 1-bed, 1-bath mobile home as a hunting cabin or replace it and build your dream home. Sold as-is; about 9 miles to Crandon and 10 to Elcho.",
+    // Source: https://www.realty.com/property/399-cth-b-pelican-lake-wi-54463 (seen 12/7/2026; showings delayed until Sun 12/13)
+    url: "#contact",
+    photo: ""
+  },
+  {
+    status: "Just Listed",
     type: "Condo",
     title: "Updated 3-Bedroom Condo at Pineridge",
     address: "334 Brookside Dr, Unit 5, Mayville, WI 53050",
