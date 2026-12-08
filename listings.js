@@ -47,7 +47,7 @@ window.EMPIRE_LISTINGS = [
       "Wooded 1.47-acre property on the ATV trail with well, conventional septic and electric already in place. Fix up the existing 1-bed, 1-bath mobile home as a hunting cabin or replace it and build your dream home. Sold as-is; about 9 miles to Crandon and 10 to Elcho.",
     // Source: https://www.realty.com/property/399-cth-b-pelican-lake-wi-54463 (seen 12/7/2026; showings delayed until Sun 12/13)
     url: "#contact",
-    photo: ""
+    photo: "assets/listings/399-cth-b.jpg"
   },
   {
     status: "Just Listed",
